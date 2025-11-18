@@ -1,0 +1,32 @@
+# --- 1. Virtual Environment (CRITICAL) ---
+# This blocks the thousands of library files
+.venv/
+venv/
+ENV/
+
+# --- 2. PyCharm Project Settings ---
+# Personal settings that shouldn't be shared
+.idea/
+
+# --- 3. Python Cache ---
+# Temporary compiled files
+__pycache__/
+*.py[cod]
+
+# --- 4. Heavy AI Models (GitHub Limit: 100MB) ---
+# If you upload these, the push WILL fail.
+*.weights
+*.pt
+*.h5
+*.onnx
+
+# --- 5. Large Media Files ---
+# Block videos, but allow your test images
+*.mp4
+*.avi
+*.mov
+*.mkv
+
+# --- 6. OS System Files ---
+.DS_Store
+Thumbs.db
